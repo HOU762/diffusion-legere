@@ -1,0 +1,75 @@
+{
+  "lignes": [
+    {
+      "guidance": 1.0,
+      "fd": 7.098320692035259,
+      "fd_ecart": 0.8393421490125704,
+      "conformite": 0.9110000133514404,
+      "conformite_ecart": 0.01131373142687035,
+      "precision": 0.9535000026226044,
+      "precision_ecart": 0.004949768035967906,
+      "rappel": 0.9230000078678131,
+      "rappel_ecart": 0.0028284328567175876,
+      "diversite": 0.9124652300104099,
+      "diversite_ecart": 0.0047158240753343425,
+      "graines": 2
+    },
+    {
+      "guidance": 1.5,
+      "fd": 4.768646180374731,
+      "fd_ecart": 0.8472661629541012,
+      "conformite": 0.9760000109672546,
+      "conformite_ecart": 0.0,
+      "precision": 0.9699999988079071,
+      "precision_ecart": 0.0028284328567175876,
+      "rappel": 0.8759999871253967,
+      "rappel_ecart": 0.005656865713435175,
+      "diversite": 0.8714418404876607,
+      "diversite_ecart": 0.004571494876264514,
+      "graines": 2
+    },
+    {
+      "guidance": 2.0,
+      "fd": 12.85039452751073,
+      "fd_ecart": 1.0292217846971299,
+      "conformite": 0.992499977350235,
+      "conformite_ecart": 0.0007070976774672692,
+      "precision": 0.9739999771118164,
+      "precision_ecart": 0.0,
+      "rappel": 0.8185000121593475,
+      "rappel_ecart": 0.012020829104337619,
+      "diversite": 0.8495782838875523,
+      "diversite_ecart": 0.002797322982632923,
+      "graines": 2
+    },
+    {
+      "guidance": 3.0,
+      "fd": 29.765710919137746,
+      "fd_ecart": 0.8618148148991059,
+      "conformite": 0.9984999895095825,
+      "conformite_ecart": 0.0021213351792503184,
+      "precision": 0.9730000197887421,
+      "precision_ecart": 0.0028284328567175876,
+      "rappel": 0.7064999938011169,
+      "rappel_ecart": 0.02192032302942492,
+      "diversite": 0.8325708522186606,
+      "diversite_ecart": 0.00020356482607226855,
+      "graines": 2
+    },
+    {
+      "guidance": 5.0,
+      "fd": 45.24772371477809,
+      "fd_ecart": 0.293882349157894,
+      "conformite": 1.0,
+      "conformite_ecart": 0.0,
+      "precision": 0.9740000069141388,
+      "precision_ecart": 0.005656823566586664,
+      "rappel": 0.6270000040531158,
+      "rappel_ecart": 0.0028284328567175876,
+      "diversite": 0.8471654371653281,
+      "diversite_ecart": 7.499071947418987e-05,
+      "graines": 2
+    }
+  ],
+  "choisie": 1.5
+}
