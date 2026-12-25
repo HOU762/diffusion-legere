@@ -7,8 +7,8 @@
 | Résolutions | 28 × 28, 14 × 14, 7 × 7 (attention à 7 × 7) |
 | Données | Fashion-MNIST, 60 000 images d'entraînement, 10 classes |
 | Entraînement | 6 000 étapes, lots de 128, AdamW, EMA 0,999, calendrier cosinus, prédiction de v |
-| Durée | 58 min sur un processeur à 2 cœurs |
-| Mémoire | Environ 0,6 Go estimés à l'entraînement ; VRAM à mesurer sur Colab |
+| Durée | 58 min sur un processeur à 2 cœurs ; 37 min pour le même entraînement sur un GPU T4 |
+| Mémoire | 743 Mo de VRAM au plus à l'entraînement, mesurés sur un GPU T4 |
 | Réglage conseillé | DPM-Solver++, 20 étapes, guidance 1,5 |
 
 ## Usage prévu

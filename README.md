@@ -23,6 +23,10 @@ qualité équivalente à 1 000 étapes de DDPM, 55 fois plus vite.**
 La FD est calculée avec notre propre classifieur : elle n'est **pas comparable** aux FID publiés.
 À 100 et 1 000 étapes, une seule graine ; trois graines sinon.
 
+**Sur un GPU T4 (Colab) :** l'entraînement final dure 37 min et utilise au plus **743 Mo de VRAM** (limite : 12 Go).
+Le gain de vitesse est le même : 0,18 s en 20 étapes contre 9,7 s en 1 000, soit 54 fois plus vite.
+Mesures : `entrainement_gpu_t4.json` et `vitesse_gpu_t4.json` dans `results/tableaux/`.
+
 ![Comparaison des méthodes](results/figures/methodes.png)
 
 ## Installation et lancement

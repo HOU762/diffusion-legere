@@ -1,0 +1,33 @@
+{
+  "appareil": "GPU T4 (Google Colab)",
+  "entrainements": [
+    {
+      "nom": "essai_lineaire_eps",
+      "images": 15000,
+      "etapes": 1500,
+      "duree_min": 9.3,
+      "vram_max_mo": 607
+    },
+    {
+      "nom": "essai_cosinus_eps",
+      "images": 15000,
+      "etapes": 1500,
+      "duree_min": 9.3,
+      "vram_max_mo": 607
+    },
+    {
+      "nom": "essai_cosinus_v",
+      "images": 15000,
+      "etapes": 1500,
+      "duree_min": 9.3,
+      "vram_max_mo": 607
+    },
+    {
+      "nom": "complet",
+      "images": 60000,
+      "etapes": 6000,
+      "duree_min": 37.1,
+      "vram_max_mo": 743
+    }
+  ]
+}
