@@ -1,0 +1,9 @@
+torch>=2.4
+numpy
+scipy
+matplotlib
+pyyaml
+pillow
+gradio>=5
+jupyter
+pytest

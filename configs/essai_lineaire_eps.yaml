@@ -1,0 +1,16 @@
+# Essai 1 : réglages du DDPM d'origine, 5 classes, 15 000 images
+nom: essai_lineaire_eps
+classes: [0, 1, 3, 7, 8]
+par_classe: 3000      # images d'entraînement par classe
+calendrier: lineaire      # lineaire | cosinus
+prediction: eps      # eps (bruit) | v (vitesse)
+T: 1000             # étapes de bruit pendant l'entraînement
+base: 32            # canaux du premier étage du U-Net
+multiplicateurs: [1, 2, 4]
+dropout: 0.0
+lot: 128
+etapes: 1500
+pas_apprentissage: 0.001
+ema: 0.999
+p_sans_classe: 0.1  # part des images entraînées sans leur classe (guidance)
+graine: 0

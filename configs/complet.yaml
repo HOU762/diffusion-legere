@@ -1,0 +1,16 @@
+# Modèle final : les 10 classes et les 60 000 images
+nom: complet
+classes: null
+par_classe: null      # images d'entraînement par classe
+calendrier: cosinus      # lineaire | cosinus
+prediction: v      # eps (bruit) | v (vitesse)
+T: 1000             # étapes de bruit pendant l'entraînement
+base: 32            # canaux du premier étage du U-Net
+multiplicateurs: [1, 2, 4]
+dropout: 0.0
+lot: 128
+etapes: 6000
+pas_apprentissage: 0.001
+ema: 0.999
+p_sans_classe: 0.1  # part des images entraînées sans leur classe (guidance)
+graine: 0

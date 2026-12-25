@@ -1,0 +1,7 @@
+data/brut/
+modeles/essai_*.pt
+results/exemples/*.pt
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
